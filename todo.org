@@ -1,0 +1,8 @@
+#+title: Todo
+
+- Import model definitions
+  - Modify stride
+- Load ConvNext weights
+- Linear probing
+  - patch prediction
+  - load dataset
