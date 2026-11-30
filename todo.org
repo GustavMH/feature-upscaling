@@ -6,3 +6,14 @@
 - Linear probing
   - patch prediction
   - load dataset
+
+Hypothesis: The model downscaling factor has a large influence on dense prediction.
+Proof/motivation: Modifying the size of the input image to a ConvNext improves performance without increasing the amount of information, that is producing denser feature maps improves performance.
+This changes to things simultaneously, the scaling factor and the receptive field.
+By changing the input kernel of a ConvNeXt, the receptive field can be reduced independently of the scaling factor, isolating the effect.
+
+The following experiments aim to establish whether improved performance stems from a smaller receptive field, denser features, or a smaller receptive field and denser features together.
+
+Smaller receptive field: Downscale the kernel, keep the stride.
+Denser features: reduce the stride.
+Both: Reduce stride and kernel size.
