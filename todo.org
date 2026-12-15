@@ -14,6 +14,10 @@ By changing the input kernel of a ConvNeXt, the receptive field can be reduced i
 
 The following experiments aim to establish whether improved performance stems from a smaller receptive field, denser features, or a smaller receptive field and denser features together.
 
-Smaller receptive field: Downscale the kernel, keep the stride.
-Denser features: reduce the stride.
+Smaller receptive field:
+- Downscale the kernel, keep the stride.
+  Equiv. Upscale input by N times, increase stride by N times
+Denser features:
+- reduce the stride.
 Both: Reduce stride and kernel size.
+- Equiv. Upscale input by N times
