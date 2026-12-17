@@ -1,6 +1,4 @@
 #!/usr/bin/env python3
-
-
 from PIL import Image
 from io import BytesIO
 from pathlib import Path
@@ -46,6 +44,3 @@ class ZipNacala(Dataset):
 
     def __len__(self):
         return len(self.images)
-
-
-ZipNacala()
