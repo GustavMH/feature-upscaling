@@ -2,3 +2,5 @@
 *.pyc
 id_rsa
 id_rsa.pub
+train/
+train.zip
